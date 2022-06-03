@@ -1,6 +1,6 @@
 # StockFEI
 ## [Home](https://github.com/BrunoSoffo/-StockFEI/wiki)
-## Marketing<br/>
+## Market<br/>
 * [Casos de Uso](https://github.com/BrunoSoffo/-StockFEI/wiki/Casos-de-Uso-%7C-Marketing)</br>
 * [UC1](https://github.com/BrunoSoffo/-StockFEI/wiki/Especificação-UC1)
 * [UC2](https://github.com/BrunoSoffo/-StockFEI/wiki/Especificação-UC2)
