@@ -2,5 +2,12 @@
 ## [Home](https://github.com/BrunoSoffo/-StockFEI/wiki)
 ## Marketing<br/>
 * [Casos de Uso](https://github.com/BrunoSoffo/-StockFEI/wiki/Casos-de-Uso-%7C-Marketing)</br>
+* [UC1](https://github.com/BrunoSoffo/-StockFEI/wiki/Especificação-UC1)
+* [UC2](https://github.com/BrunoSoffo/-StockFEI/wiki/Especificação-UC2)
+* [UC3](https://github.com/BrunoSoffo/-StockFEI/wiki/Especificação-UC3)
+* [UC4](https://github.com/BrunoSoffo/-StockFEI/wiki/Especificação-UC4)
+* [UC5](https://github.com/BrunoSoffo/-StockFEI/wiki/Especificação-UC5)
+* [UC6](https://github.com/BrunoSoffo/-StockFEI/wiki/Especificação-UC6)
+* [UC7](https://github.com/BrunoSoffo/-StockFEI/wiki/Especificação-UC7)
 ## DealBroker
 * [Casos de Uso](https://github.com/BrunoSoffo/-StockFEI/wiki/Casos-de-Uso-%7C-DealBroker)
