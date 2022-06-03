@@ -1,5 +1,5 @@
 # StockFEI
 ## [Home](https://github.com/BrunoSoffo/-StockFEI/wiki)
-* ## Marketing
+## Marketing
 * Casos de Uso
 ## DealBroker
