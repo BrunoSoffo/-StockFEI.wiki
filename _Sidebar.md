@@ -11,3 +11,4 @@
 * [UC7](https://github.com/BrunoSoffo/-StockFEI/wiki/Especificação-UC7)
 ## DealBroker
 * [Casos de Uso](https://github.com/BrunoSoffo/-StockFEI/wiki/Casos-de-Uso-%7C-DealBroker)
+* [UC1 - Inicialização do Pregão](https://github.com/BrunoSoffo/-StockFEI/wiki/UC001---Inicialização-do-Pregão)
