@@ -14,3 +14,4 @@
 * [UC1 - Inicialização do Pregão](https://github.com/BrunoSoffo/-StockFEI/wiki/UC001---Inicialização-do-Pregão)
 * [UC2 - Processo de Venda](https://github.com/BrunoSoffo/-StockFEI/wiki/UC2---Processo-de-Venda)
 * [UC3 - Processo de Compra](https://github.com/BrunoSoffo/-StockFEI/wiki/UC3---Processo-de-Compra)
+* [UC4 - Fim do Pregão](https://github.com/BrunoSoffo/-StockFEI/wiki/UC004---Fim-do-Pregão)
