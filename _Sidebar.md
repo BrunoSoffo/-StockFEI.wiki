@@ -13,3 +13,4 @@
 * [Casos de Uso](https://github.com/BrunoSoffo/-StockFEI/wiki/Casos-de-Uso-%7C-DealBroker)
 * [UC1 - Inicialização do Pregão](https://github.com/BrunoSoffo/-StockFEI/wiki/UC001---Inicialização-do-Pregão)
 * [UC2 - Processo de Venda](https://github.com/BrunoSoffo/-StockFEI/wiki/UC2---Processo-de-Venda)
+* [UC3 - Processo de Compra](https://github.com/BrunoSoffo/-StockFEI/wiki/UC3---Processo-de-Compra)
